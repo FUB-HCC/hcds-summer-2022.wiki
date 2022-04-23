@@ -21,8 +21,6 @@ In this session we will introduce mainly organizational aspects: the schedule of
 [Slide for first exercise]().
 
 ## Assignment
-🕐 &nbsp; **Due: Tue, 2022-05-03 10:00 AM**
-
 An assignment usually consists of a programming part `Ax` and a reflection part `Ry`, so does this first assignment.
 
 ### `A1` - Warm up **[1 point]**
