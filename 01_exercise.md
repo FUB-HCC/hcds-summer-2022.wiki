@@ -26,6 +26,8 @@ In this session we will introduce mainly organizational aspects: the schedule of
 An assignment usually consists of a programming part `Ax` and a reflection part `Ry`, so does this first assignment.
 
 ### `A1` - Warm up **[1 point]**
+🕐 &nbsp; **Due: Tue, 2022-05-10 10:00 AM**
+
 We will have a folder for each programming assignment in the code section of this repository. --> https://github.com/FUB-HCC/hcds-summer-2022/tree/main/assignments --> `A1_R1_WarmUp`. Each group will create a subfolder for each assignment, named after their group name. For this assignment, each student will put their code into their own subfolder inside the group folder. This folder should be named using your **fi**rst name & **la**st name initials e.g. `fila`.
 
 1. Create your group subfolder in `hcds-summer-2022/assignments/A1_R1_WarmUp/` with your group name.
@@ -40,6 +42,8 @@ The resulting paths for you files should look like this:
 - `hcds-summer-2022/assignments/A1_R1_WarmUp/GROUP/INITIALS/AI_WarmUp.ipynb`
 
 ### `R1` - Reflection **[1 point]**
+🕐 &nbsp; **Due: Tue, 2022-05-03 10:00 AM**
+
 We will keep track of each reflection inside a CSV file. The one for this assignment can be found under: `hcds-summer-2022/assignments/A1_R1_WarmUp/reflection_1.csv`.
 
 The file consists of five columns. Here is a description of the column's content:
@@ -49,8 +53,11 @@ The file consists of five columns. Here is a description of the column's content
 - **Questions**: What is still unclear about the topic, or other questions you would like to ask related to the topic.
 - **Feedback**: What feedback would you give to the way the topic was covered during the course.
 
-
-Example:
+Here is an example for a potential row in your reflection:
 | **Topic** | **Reflection** | **Rating** | **Questions** | **Feedback** |
 |-----------|----------------|------------|---------------|--------------|
-| Writing an example | By writing an example down I better understood how this process must feel like to a student. | 8 | Will this example be enough? | Writing it directly in markdown is cumbersome. |
+| Writing an example | By writing an example down I better understood how this process must feel to a student. | 8 | Will this example be enough? | Writing it directly in markdown is cumbersome. |
+
+1. Copy the reflection CSV file to your personal folder you created in `A1`.
+2. Reflect on the topics you find in the file and fill in the missing columns. Feel free to add more rows to your file.
+3. Push your edited reflection file.
