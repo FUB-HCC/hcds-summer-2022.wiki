@@ -23,7 +23,7 @@ In this session we will introduce mainly organizational aspects: the schedule of
 ## Assignment
 🕐 &nbsp; **Due: Tue, 2022-05-03 10:00 AM**
 
-An assignment usually consists of a programming part `Ax` and a (reading) reflection part `Rx`, so does this first assignment.
+An assignment usually consists of a programming part `Ax` and a reflection part `Ry`, so does this first assignment.
 
 ### `A1` - Warm up **[1 point]**
 We will have a folder for each programming assignment in the code section of this repository. --> https://github.com/FUB-HCC/hcds-summer-2022/tree/main/assignments --> `A1_R1_WarmUp`. Each group will create a subfolder for each assignment, named after their group name. For this assignment, each student will put their code into their own subfolder inside the group folder. This folder should be named using your **fi**rst name & **la**st name initials e.g. `fila`.
@@ -41,3 +41,7 @@ The resulting paths for you files should look like this:
 
 ### `R1` - Reflection **[1 point]**
 
+Example:
+| **Topic** | **Reflection** | **Rating** | **Questions** | **Feedback** |
+|-----------|----------------|------------|---------------|--------------|
+| Writing an example | By writing an example down I better understood how this process must feelslike to a student. | 8 | Will this example be enough? | Writing it directly in markdown is cumbersome. |
