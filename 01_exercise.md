@@ -29,10 +29,15 @@ An assignment usually consists of a programming part `Ax` and a (reading) reflec
 We will have a folder for each programming assignment in the code section of this repository. --> https://github.com/FUB-HCC/hcds-summer-2022/tree/main/assignments --> `A1_R1_WarmUp`. Each group will create a subfolder for each assignment, named after their group name. For this assignment, each student will put their code into their own subfolder inside the group folder. This folder should be named using your **fi**rst name & **la**st name initials e.g. `fila`.
 
 1. Create your group subfolder in `hcds-summer-2022/assignments/A1_R1_WarmUp/` with your group name.
+1. Write down your group norms in a markdown file called `norms.md` and push it into your group folder.
 1. Inside the group folder create a folder using your initials, as described above.
-1. Copy the exercise file `A1_WarmUp.ipynb` from `A1_R1_WarmUp` into your own folder. The resulting path should look like this `../assignments/A1_R1_WarmUp/GROUP/INITIALS/AI_WarmUp.ipynb`.
+1. Copy the exercise file `A1_WarmUp.ipynb` from `A1_R1_WarmUp` into your own folder. 
 1. Step through the notebook and do each ✏️ `hands on` section.
 1. Push your final notebook.
+
+The resulting paths for you files should look like this: 
+- `hcds-summer-2022/assignments/A1_R1_WarmUp/GROUP/norms.md`
+- `hcds-summer-2022/assignments/A1_R1_WarmUp/GROUP/INITIALS/AI_WarmUp.ipynb`
 
 ### `R1` - Reflection **[1 point]**
 
