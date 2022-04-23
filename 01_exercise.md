@@ -3,7 +3,7 @@
 :white_circle:
 02 | Exercise :arrow_forward:
 
-# 01 | Exercise - Introduction
+# 01 | Exercise - Warm Up
 `26.04.22`
 
 In this session we will introduce mainly organizational aspects: the schedule of the semester, upcoming assignments, and the tools we will use during the course. We will look into a small data science exercise together.
@@ -22,3 +22,17 @@ In this session we will introduce mainly organizational aspects: the schedule of
 
 ## Assignment
 🕐 &nbsp; **Due: Tue, 2022-05-03 10:00 AM**
+
+An assignment usually consists of a programming part `Ax` and a (reading) reflection part `Rx`, so does this first assignment.
+
+### `A1` - Warm up **[1 point]**
+We will have a folder for each programming assignment in the code section of this repository. --> https://github.com/FUB-HCC/hcds-summer-2022/tree/main/assignments --> `A1_R1_WarmUp`. Each group will create a subfolder for each assignment, named after their group name. For this assignment, each student will put their code into their own subfolder inside the group folder. This folder should be named using your **fi**rst name & **la**st name initials e.g. `fila`.
+
+1. Create your group subfolder in `hcds-summer-2022/assignments/A1_R1_WarmUp/` with your group name.
+1. Inside the group folder create a folder using your initials, as described above.
+1. Copy the exercise file `A1_WarmUp.ipynb` from `A1_R1_WarmUp` into your own folder. The resulting path should look like this `../assignments/A1_R1_WarmUp/GROUP/INITIALS/AI_WarmUp.ipynb`.
+1. Step through the notebook and do each ✏️ `hands on` section.
+1. Push your final notebook.
+
+### `R1` - Reflection **[1 point]**
+
