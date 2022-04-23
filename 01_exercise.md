@@ -40,8 +40,17 @@ The resulting paths for you files should look like this:
 - `hcds-summer-2022/assignments/A1_R1_WarmUp/GROUP/INITIALS/AI_WarmUp.ipynb`
 
 ### `R1` - Reflection **[1 point]**
+We will keep track of each reflection inside a CSV file. The one for this assignment can be found under: `hcds-summer-2022/assignments/A1_R1_WarmUp/reflection_1.csv`.
+
+The file consists of five columns. Here is a description of the column's content:
+- **Topic**: The topic you should reflect on. Usually, the topics will be given to you, but feel to add more if you would like to. 
+- **Reflection**: A reflection written on the topic. Feel free to write as much as you want.
+- **Rating**: An number from 1 to 10 representing how well you liked the topic, with 1 being a **strong dislike** and 10 a **strong like**.
+- **Questions**: What is still unclear about the topic, or other questions you would like to ask related to the topic.
+- **Feedback**: What feedback would you give to the way the topic was covered during the course.
+
 
 Example:
 | **Topic** | **Reflection** | **Rating** | **Questions** | **Feedback** |
 |-----------|----------------|------------|---------------|--------------|
-| Writing an example | By writing an example down I better understood how this process must feelslike to a student. | 8 | Will this example be enough? | Writing it directly in markdown is cumbersome. |
+| Writing an example | By writing an example down I better understood how this process must feel like to a student. | 8 | Will this example be enough? | Writing it directly in markdown is cumbersome. |
