@@ -1,6 +1,6 @@
 # Human-centered Data Science - Summer Term 2022
 
-This wiki contains everything regarding the Human-centered Data Science course during the summer term 2022. Please follow the [guidelines]() while editing the wiki! We will update the _exercise notes_ for each session as we go.
+This wiki contains everything regarding the Human-centered Data Science course during the summer term 2022. We will update the _exercise notes_ for each session as we go. Please use the sidebar to right to navigate to specific exercises :point_right:. 
 
 Best, Claudia Müller-Birn and Lars
 
