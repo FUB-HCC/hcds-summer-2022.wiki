@@ -20,6 +20,17 @@ Detailed instructions for launching a jupyter notebook (including how to change 
 
 There are also other ways to run a jupyter notebook. Many editors or IDEs have support for running notebooks directly within them. You can check the editors section below for some recommendations.
 
+### Running a collaborative jupyter notebook
+There are many sites available that offer collaboration services with jupyter notebooks (with a different degree of collaboration functionality). Here is a non-exhaustive list of options:
+- [CoCalc](https://cocalc.com/features/jupyter-notebook)
+- [Deepnote](https://deepnote.com/)
+- [Google Colab](https://colab.research.google.com/)
+- [Kaggle Kernels](https://www.kaggle.com/code)
+- [Binder](https://mybinder.org/)
+- [Curvenote](https://curvenote.com/)
+
+Jupyter notebook is by itself running a local server. You can also host that that server and enable collaboration using the `--collaborative` flag.
+
 
 ## Installing Packages
 You can install new python packages using [pip](https://pypi.org/project/pip/) or [conda](https://docs.conda.io/en/latest/). If you installed Anaconda you can also do this using the Anaconda Navigator.
