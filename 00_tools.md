@@ -48,3 +48,5 @@ conda install PACKAGENAME
 ```
 
 For the Anaconda Navigator you can install additional packages inside the `Environments` tab. Make sure that you select `not installed`or `all` when you are searching for a package. Detailed instructions can be found [here](https://docs.anaconda.com/anaconda/navigator/tutorials/manage-packages/).
+
+## Editors
