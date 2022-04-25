@@ -12,3 +12,6 @@ In the [exercise notes](https://github.com/FUB-HCC/hcds-summer-2022/tree/main/ex
 
 ## Tools
 We use many tools during this course, e.g. Python, Jupyter Notebooks, etc. You can find some information on how to use them on the tools wiki page.
+
+## Troubleshooting
+- Trouble with previewing notebooks directly in GitHub? --> https://nbviewer.jupyter.org/
