@@ -44,7 +44,7 @@ The resulting paths for you files should look like this:
 ### `R1` - Reflection **[1 point]**
 🕐 &nbsp; **Due: Tue, 2022-05-03 10:00 AM**
 
-We will keep track of each reflection inside a CSV file. The one for this assignment can be found under: `hcds-summer-2022/assignments/A1_R1_WarmUp/reflection_1.csv`.
+We will keep track of each reflection inside a CSV file. Why do we do this? We want to have the reflection in a machine-readable format, so that we are able to analyze them later systematically. The CSV file for this assignment can be found under: `hcds-summer-2022/assignments/A1_R1_WarmUp/reflection_1.csv`.
 
 The file consists of five columns. Here is a description of the column's content:
 - **Topic**: The topic you should reflect on. Usually, the topics will be given to you, but feel to add more if you would like to. 
@@ -61,3 +61,9 @@ Here is an example for a potential row in your reflection:
 1. Copy the reflection CSV file to your personal folder you created in `A1`.
 2. Reflect on the topics you find in the file and fill in the missing columns. Feel free to add more rows to your file.
 3. Push your edited reflection file.
+
+#### Editing a CSV file
+You can simply use your favorite text editor to enter your writing between the commas. Alternatively, you can use an extension like [Edit csv](https://github.com/janisdd/vscode-edit-csv) for your editor, or use a spreadsheet program like Excel.
+- It may be easier to write your reflections somewhere else and then copy the content inside the CSV file.
+- If you use commas in your writing, make sure to properly escape them like this `","`, so that they are not treated as a separator.
+- You may also use a different separator if you so desire, e.g. semicolons or tabs.  
