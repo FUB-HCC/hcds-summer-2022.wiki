@@ -18,7 +18,7 @@ In this session we will introduce mainly organizational aspects: the schedule of
 - 11:40 - 11:45: Goodbye and outlook
 
 ## Session notes
-[Slide for first exercise]().
+[Slides for first exercise](https://github.com/FUB-HCC/hcds-summer-2022/blob/main/exercise/HCDS22_Exercise-01.pdf).
 
 ## Assignment
 An assignment usually consists of a programming part `Ax` and a reflection part `Ry`, so does this first assignment. 
