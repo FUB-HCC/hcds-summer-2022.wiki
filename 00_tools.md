@@ -18,7 +18,7 @@ You can also start the notebook server using the Anaconda Navigator if you chose
 
 Detailed instructions for launching a jupyter notebook (including how to change the startup folder) can be found [here](https://jupyter-notebook-beginner-guide.readthedocs.io/en/latest/execute.html).
 
-There are also other ways to run a jupyter notebook. Many editors or IDEs have support for running notebooks directly within them. You can check the editors section below for some recommendations.
+There are also other ways to run a jupyter notebook. Many editors or IDEs have support for running notebooks directly within them, e.g. [VS Code](https://code.visualstudio.com/) or [PyCharm](https://www.jetbrains.com/pycharm/).
 
 ### Running a collaborative jupyter notebook
 There are many sites available that offer collaboration services with jupyter notebooks (with a different degree of collaboration functionality). Here is a non-exhaustive list of options:
@@ -48,5 +48,3 @@ conda install PACKAGENAME
 ```
 
 For the Anaconda Navigator you can install additional packages inside the `Environments` tab. Make sure that you select `not installed`or `all` when you are searching for a package. Detailed instructions can be found [here](https://docs.anaconda.com/anaconda/navigator/tutorials/manage-packages/).
-
-## Editors
