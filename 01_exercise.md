@@ -21,7 +21,9 @@ In this session we will introduce mainly organizational aspects: the schedule of
 [Slide for first exercise]().
 
 ## Assignment
-An assignment usually consists of a programming part `Ax` and a reflection part `Ry`, so does this first assignment.
+An assignment usually consists of a programming part `Ax` and a reflection part `Ry`, so does this first assignment. 
+
+If you are unsure how to set everything up, or don't know how to open a jupyter notebook, please check out the wiki's [tools page](https://github.com/FUB-HCC/hcds-summer-2022/wiki/00_tools).
 
 ### `A1` - Warm up **[1 point]**
 🕐 &nbsp; **Due: Tue, 2022-05-10 10:00 AM**
