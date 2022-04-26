@@ -4,6 +4,17 @@ This wiki contains everything regarding the Human-centered Data Science course d
 
 Best, Claudia Müller-Birn and Lars
 
+## About
+Exercise time: Tuesday 10:15 a.m. - 11:45 a.m.
+Exercise room: T9/051 Seminarraum (Takustr. 9) 
+### Consultation Hour
+Time: Monday 4:15 p.m. - 5:15 p.m.
+Room: https://fu-berlin.webex.com/meet/lars.sipos
+
+## Github
+If you don't have write access to this repository, please send a mail to lars.sipos@fu-berlin.de with your mail or Github user name.
+Else, you can also fork this repository and create a pull request.
+
 ## Questions❓
 We will use the [Github Issues](https://github.com/FUB-HCC/hcds-summer-2022/issues) for answering questions, so please use them, and ask a question. You are definitely not the only one with a question in mind. Everybody is invited to answer and help! 
 
