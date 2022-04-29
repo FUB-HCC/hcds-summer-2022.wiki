@@ -44,6 +44,9 @@ The resulting paths for you files should look like this:
 ### `R1` - Reflection **[Optional]**
 🕐 &nbsp; **Due: Tue, 2022-05-03 10:00 AM**
 
+> :exclamation: **Note**: Writing this reflection is not mandatory anymore. This is also something different than the lecture reflection assignment (which is mandatory). Please check the announcement in Whiteboard!
+
+
 We will keep track of each reflection inside a CSV file. Why do we do this? We want to have the reflection in a machine-readable format, so that we are able to analyze them later systematically. The CSV file for this assignment can be found under: `hcds-summer-2022/assignments/A1_R1_WarmUp/reflection_1.csv`.
 
 The file consists of five columns. Here is a description of the column's content:
