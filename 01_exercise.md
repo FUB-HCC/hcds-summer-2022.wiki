@@ -42,7 +42,6 @@ The resulting paths for you files should look like this:
 - `hcds-summer-2022/assignments/A1_R1_WarmUp/GROUP/INITIALS/AI_WarmUp.ipynb`
 
 ### `R1` - Reflection **[Optional]**
-🕐 &nbsp; **Due: Tue, 2022-05-03 10:00 AM**
 
 > :exclamation: **Note**: Writing this reflection is not mandatory anymore. This is also something different than the lecture reflection assignment (which is mandatory). Please check the announcement in Whiteboard!
 
