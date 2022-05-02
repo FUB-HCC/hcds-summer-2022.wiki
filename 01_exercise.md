@@ -1,7 +1,7 @@
 [🏠 ](https://github.com/FUB-HCC/hcds-summer-2022/wiki)&nbsp;
 [:arrow_backward: Wiki Home](https://github.com/FUB-HCC/hcds-summer-2022/wiki)
 :white_circle:
-02 | Exercise :arrow_forward:
+[02 | Exercise :arrow_forward:](../wiki/02_exercise)
 
 # 01 | Exercise - Warm Up
 `26.04.22`
@@ -36,6 +36,9 @@ We will have a folder for each programming assignment in the code section of thi
 1. Copy the exercise file `A1_WarmUp.ipynb` from `A1_R1_WarmUp` into your own folder. 
 1. Step through the notebook and do each ✏️ `hands on` section.
 1. Push your final notebook.
+1. Submit your group's commit hash to `Exercise Programming Assignment 1` in Whiteboard. 
+
+> :exclamation: **Note**: The last step of adding you group's commit hash to Whiteboard is new.
 
 The resulting paths for you files should look like this: 
 - `hcds-summer-2022/assignments/A1_R1_WarmUp/GROUP/norms.md`
