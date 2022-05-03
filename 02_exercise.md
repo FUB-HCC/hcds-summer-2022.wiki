@@ -26,7 +26,7 @@ In this exercise you will be working with the [German Credit Data (GCD)][1]<sup>
 
 Create your group subfolder in `hcds-summer-2022/assignments/A2_GCD_Explo/` with your group name. Create a jupyter notebook file called `A2_GCD_Explo.ipynb` inside your group folder. You will use this notebook to work on the assignment's tasks and to document your steps. At the end, your group's final solution should be contained within the notebook. 
 
-:exclamation: Don't forget to submit your group's final commit hash to the `Exercise Programming Assignment 2 ` Whiteboard assignment!
+:exclamation: Don't forget to submit your group's final commit hash to the `Exercise Programming Assignment 2` Whiteboard assignment!
 
 
 ### Data Acquisition
