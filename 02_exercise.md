@@ -6,7 +6,7 @@
 # 02 | Exercise - Dataset Exploration
 `03.05.22`
 
-In this exercise session we will discuss the first steps of the typical data science workflow and explore a well-known dataset in the second assignment.
+In this exercise session, we will recap and discuss the first steps of the typical data science workflow. In the second assignment, we will explore a well-known dataset, which we will also use in future exercises to cover topics like reproducibility or fairness.
 
 ## Agenda
 - 10:15 - 10:25: Welcome and arrival
@@ -22,9 +22,9 @@ In this exercise session we will discuss the first steps of the typical data sci
 ## Assignment 2 - Data Acquisition, Pre-processing and Data Analysis **[1 point]**
 🕐 &nbsp; **Due: Tue, 2022-05-17 10:00 AM**
 
-In this exercise you will be working with the [German Credit Data (GCD)][1]<sup>[1]</sup> dataset. We will also use this dataset in the following assignments, so now is the perfect opportunity to get acquainted with it.
+In this exercise you will be working with the [German Credit Data (GCD)][1]<sup>[1]</sup> dataset. We will also use this dataset in the following assignments, so now is the perfect opportunity to get acquainted with it. This dataset has been used in various scientific papers. Any time you spend with it now, you won't have to invest in a future assignment.
 
-Create your group subfolder in `hcds-summer-2022/assignments/A2_GCD_Explo/` with your group name. Create a jupyter notebook file called `A2_GCD_Explo.ipynb` inside your group folder. You will use this notebook to work on the assignment's tasks and to document your steps. At the end, your group's final solution should be contained within the notebook. 
+Create your group subfolder in `hcds-summer-2022/assignments/A2_GCD_Explo/` with your group name. Create a jupyter notebook file called `A2_GCD_Explo.ipynb` inside your group folder. You will use this notebook to work on the assignment's tasks and to document your steps. In the end, your group's final solution should be contained within the notebook. 
 
 :exclamation: Don't forget to submit your group's final commit hash to the `Exercise Programming Assignment 2` Whiteboard assignment!
 
@@ -39,17 +39,17 @@ Read the `german.doc` file to understand more of what you just downloaded.
 What can you already tell about this dataset? Where does it come from and how was the data collected? :pencil2: Write down your insights into a separate cell in your notebook! 
 
 ### Pre-processing
-We to process the dataset so that it is more human-readable. This will make gaining insights from it easier down the line.
+We want to process the dataset so that it is more human-readable. This will make gaining insights from it easier down the line.
 
 1. Transform the `german.data` file into the CSV file format, i.e. `german_processed.csv`.
 2. Add a header row with the attribute names.
-3. Convert all categorical data points into something more human understandable, e.g. `A42 -> furniture/equipment`.
+3. Convert all categorical data points into something more human-understandable, e.g. `A42 -> furniture/equipment`.
 4. Submit the final processed CSV file to your group folder (`hcds-summer-2022/assignments/A2_GCD_explo/GROUP`).
 
 ### Data Analysis
 It is now time to explore the processed dataset. 
 
-This task is intended to be open-ended so that you are able to explore and try out different ideas. You may use whatever data analysis methods you know. Draw inspirations from your prior knowledge and your backgrounds. 
+This task is intended to be open-ended so that you are able to explore and try out different ideas. You may use whatever data analysis methods you know. Draw inspirations from your prior knowledge and your background. 
 
 You may look at the following topics for inspiration:
 
@@ -67,7 +67,7 @@ We are interested in your feedback to improve this course. We will read all of y
 
 Add a file called `feedback.txt` to your group folder. 
 
-Write down your feedback to the lecture, the exercises or the assignments in the text file. You may also write about your insights, what you found interesting, or questions that you have.
+Write down your feedback on the lecture, the exercises, or the assignments in the text file. You may also write about your insights, what you found interesting, or questions that you have.
 
 ### Checklist for Deliverables
 - [ ] `A2_GCD_explo.ipynb`
