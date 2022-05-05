@@ -67,7 +67,7 @@ We are interested in your feedback to improve this course. We will read all of y
 
 Add a file called `feedback.txt` to your group folder. 
 
-Write down your feedback on the lecture, the exercises, or the assignments in the text file. You may also write about your insights, what you found interesting, or questions that you have.
+Write down your feedback on the lecture, the exercises, or the assignments in the text file. Please also write down roughly how much time you needed for the assignment. You may also write about your insights, what you found interesting, or questions that you have.
 
 ### Checklist for Deliverables
 - [ ] `A2_GCD_explo.ipynb`
