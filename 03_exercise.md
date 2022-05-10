@@ -1,12 +1,12 @@
 [🏠 ](https://github.com/FUB-HCC/hcds-summer-2022/wiki)&nbsp;
-[:arrow_backward: 01 | Exercise](../wiki/02_exercise)
+[:arrow_backward: 02 | Exercise](../wiki/02_exercise)
 :white_circle:
-[03 | Exercise :arrow_forward:]()
+[04 | Exercise :arrow_forward:]()
 
-# 02 | Exercise - Dataset Exploration
+# 03 | Exercise - Assignment 1 discussion and Values task
 `10.05.22`
 
-In this exercise session, we will review and discuss the first assignment. After that, we will go through a case, where you have to deliberate your own values for your data science practice and think about potential values of others.
+In this exercise session, we will review and discuss the first assignment. After that, we will go through a case, where you have to deliberate your own values for your data science practice and think about the potential values of others.
 
 ## Agenda
 - 10:15 - 10:20: Welcome and arrival
@@ -20,7 +20,7 @@ In this exercise session, we will review and discuss the first assignment. After
 [Slides for the third exercise](https://github.com/FUB-HCC/hcds-summer-2022/blob/main/exercise/HCDS22_Exercise-03.pdf).
 
 ## In-exercise Task: Values
-In the lecture we discussed that in order to incorporate principles into your data science practice, you need to develop a shared ethos. A prerequisite for developing such a shared ethos is an understanding of your own values.
+In the lecture, we discussed that in order to incorporate principles into your data science practice, you need to develop a shared ethos. A prerequisite for developing such a shared ethos is an understanding of your own values.
 
 Let's imagine the following scenario:
 
