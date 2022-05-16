@@ -63,7 +63,7 @@ You may look at the following topics for inspiration:
 Make sure that all your visualizations are directly viewable when you open the file on Github. You may of course diverge from this if you have this *"super awesome visualization"* that is not rendered in Github's web view. In that case, please add a screenshot of that visualization to your folder. 
 
 ### Feedback
-We are interested in your feedback to improve this course. We will read all of your feedback  What you share may have a direct impact on the rest of the course, or future iterations of it. 
+We are interested in your feedback to improve this course. We will read all of your feedback.  What you share may have a direct impact on the rest of the course, or future iterations of it. 
 
 Add a file called `feedback.txt` to your group folder. 
 
