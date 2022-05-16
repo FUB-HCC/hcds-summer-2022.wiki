@@ -77,6 +77,6 @@ Write down your feedback on the lecture, the exercises, or the assignments in th
 
 ***
 ### References
-<sup>[1]</sup> Professor Dr. Hans Hofmann (2000). Statlog (German Credit Data) Data Set, UCI Machine Learning Repository.
+<sup>[1]</sup> Professor Dr. Hans Hofmann (1994). Statlog (German Credit Data) Data Set, UCI Machine Learning Repository.
 
 [1]: https://archive.ics.uci.edu/ml/datasets/statlog+(german+credit+data) 
