@@ -1,7 +1,7 @@
 [🏠 ](https://github.com/FUB-HCC/hcds-summer-2022/wiki)&nbsp;
 [:arrow_backward: Wiki Home](https://github.com/FUB-HCC/hcds-summer-2022/wiki)
 :white_circle:
-[02 | Exercise :arrow_forward:](../wiki/02_exercise)
+[02 | Exercise :arrow_forward:](../wiki/02_exercise_A2)
 
 # 01 | Exercise - Warm Up
 `26.04.22`
