@@ -76,7 +76,9 @@ Write down your feedback on the lecture, the exercises, or the assignments in th
 ***
 ### References
 <sup>[1]</sup> Professor Dr. Hans Hofmann (1994). Statlog (German Credit Data) Data Set, UCI Machine Learning Repository.
+
 <sup>[2]</sup> Ulrike Grömping (2019). South German Credit Data Set, UCI Machine Learning Repository.
+
 <sup>[3]</sup> S. Verma and J. Rubin, “Fairness definitions explained,” in Proceedings of the International Workshop on Software Fairness, Gothenburg Sweden, May 2018, pp. 1–7. doi: 10.1145/3194770.3194776.
 
 [1]: https://archive.ics.uci.edu/ml/datasets/statlog+(german+credit+data) 
