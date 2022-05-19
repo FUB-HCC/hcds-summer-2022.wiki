@@ -48,7 +48,7 @@ Make sure that ..
 This task is intended to be open-ended so that you are able to explore and try out different ideas. You may use whatever models and packages methods you know. Draw inspirations from your teams' prior knowledge and your backgrounds.
 
 ### Reproducing Results
-:exclamation: **Update (17.05.22)**: We are currently reviewing this task, because of the problems with the German Credit dataset that recently came to light. Please refrain from working on this task until further notice.
+:exclamation: **Note**: Despite the problems with the German Credit dataset, we will still be using it for this exercise. Reproducing the results is still possible, while drawing different conclusions from it. Maybe you are able to find something that should have raised some eyebrows in the original work.
 
 For the next task, you will try to reproduce the results from someone else; a model from the paper called [Fairness definitions explained][3]<sup>[3]</sup>. As you can imagine from the paper's name, we will come back to it later for our exercise on fairness. Use this opportunity to get familiar with it.
 
