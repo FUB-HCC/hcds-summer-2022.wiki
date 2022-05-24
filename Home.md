@@ -8,8 +8,10 @@ Best, Claudia Müller-Birn and Lars
 Exercise time: Tuesday 10:15 a.m. - 11:45 a.m.
 Exercise room: T9/051 Seminarraum (Takustr. 9) 
 ### Consultation Hour
-Time: Monday 4:15 p.m. - 5:15 p.m.
+~~Time: Monday 4:15 p.m. - 5:15 p.m.~~ 
 Room: https://fu-berlin.webex.com/meet/lars.sipos
+
+**Update:** Please send an e-mail to lars.sipos@fu-berlin.de to arrange a consultation meeting.
 
 ## Github
 If you don't have write access to this repository, please send a mail to lars.sipos@fu-berlin.de with your mail or Github user name.
