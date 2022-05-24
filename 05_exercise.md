@@ -25,7 +25,7 @@ Last week, we noticed some problems with the [German Credit Data][1]<sup>[1]</su
 1. Decide on a dataset you want to analyze. Maybe think about a paper you recently read and a dataset they used for their research.
 2. Analyze the dataset with all the methods you know of. Below are some points you may consider during your analysis.
 3. Prepare a short presentation about your findings (~ 5 minutes).
-4. Upload the presentation to: `https://github.com/FUB-HCC/hcds-summer-2022/tree/main/exercise/tasks/ex05_datasets`
+4. Upload the presentation to: `../hcds-summer-2022/tree/main/exercise/tasks/ex05_datasets`.
 5. [Optional] If you are done with your dataset (or you think it's perfect) start looking into another one.
 
 ### What you may consider:
