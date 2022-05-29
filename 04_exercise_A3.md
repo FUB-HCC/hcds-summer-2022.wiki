@@ -28,7 +28,7 @@ After having analyzed the data in the last assignment, we will continue our work
 
 Create your group subfolder in `hcds-summer-2022/assignments/A3_Reproducibility/` with your group name. Create a jupyter notebook file called `A3_Reproducibility.ipynb` inside your group folder. You will use this notebook to work on the assignment's tasks and to document your steps. In the end, your group's final solution should be contained within the notebook. 
 
-:exclamation: **Update**: You may preprocess the South German Credit Data as you did for the German Credit in Assignment 2, or you use the preprocessed data that will be uploaded in the Assignment 3 folder by the end of this weekend (28./29.05).
+:exclamation: **Update**: You may use the preprocessed data sheet in the folder on the soutch german credit data.
 
 :exclamation: Don't forget to submit your group's final commit hash to the `Exercise Programming Assignment 3` Whiteboard assignment!
 
