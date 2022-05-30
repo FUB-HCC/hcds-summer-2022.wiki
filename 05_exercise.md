@@ -1,7 +1,7 @@
 [🏠 ](https://github.com/FUB-HCC/hcds-summer-2022/wiki)&nbsp;
 [:arrow_backward: 04 | Exercise](../wiki/04_exercise_A3)
 :white_circle:
-[06 | Exercise :arrow_forward:]()
+[06 | Exercise :arrow_forward:](../wiki/06_exercise)
 
 # 05 | Exercise - Appraising popular datasets
 `24.05.22`

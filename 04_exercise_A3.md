@@ -24,11 +24,11 @@ In this exercise session, we will review and discuss the second assignment. Afte
 
 After having analyzed the data in the last assignment, we will continue our work with the [German Credit Data (GCD)][1]<sup>[1]</sup> dataset.
 
-:exclamation: **Update**: Please use the [South German Credit Data Set][2]<sup>[2]</sup> instead! We discussed this in the exercise, but if you weren't present, we recommend you reading this [note](http://www1.beuth-hochschule.de/FB_II/reports/Report-2019-004.pdf). Make use of your preprocessing script from the last assignment and modify it if necessary.
+:exclamation: **Update**: Please use the [South German Credit Data Set][2]<sup>[2]</sup> instead! We discussed this in the exercise, but if you weren't present, we recommend you reading this [note](http://www1.beuth-hochschule.de/FB_II/reports/Report-2019-004.pdf). ~~Make use of your preprocessing script from the last assignment and modify it if necessary~~.
+
+:exclamation: **Update 2**: You may now use the already preprocessed South German dataset that we provide [in the assignment 3 folder](https://github.com/FUB-HCC/hcds-summer-2022/blob/main/assignments/A3_Reproducibility/south_german_credit_data_preprocessed.csv).
 
 Create your group subfolder in `hcds-summer-2022/assignments/A3_Reproducibility/` with your group name. Create a jupyter notebook file called `A3_Reproducibility.ipynb` inside your group folder. You will use this notebook to work on the assignment's tasks and to document your steps. In the end, your group's final solution should be contained within the notebook. 
-
-:exclamation: **Update**: You may use the preprocessed data sheet in the folder on the soutch german credit data.
 
 :exclamation: Don't forget to submit your group's final commit hash to the `Exercise Programming Assignment 3` Whiteboard assignment!
 
@@ -37,7 +37,7 @@ Now you will have the opportunity to use the knowledge of the dataset you gained
 
 In this task, you shall also demonstrate that you can follow best practices for open scientific research in designing and implementing your project and make your project fully reproducible by others. Review the [reproducibility slides from the lecture](https://github.com/FUB-HCC/hcds-summer-2022/blob/main/lecture/HCDS22-03_Reproducibility.pdf). While working on the task, **keep in mind the key practices of a reproducible workflow**.
 
-1. Build a model that is predicting the creditworthiness of applicants. ~~Make us of the pre-processed German Credit Data from the last assignment (`german_processed.csv`)~~. Use a modified processing script from the last assignment to process the [South German Credit Data Set][2]<sup>[2]</sup>. After that, make use of this processed data to build your model.
+1. Build a model that is predicting the creditworthiness of applicants. Make us of the pre-processed [South German Credit dataset](https://github.com/FUB-HCC/hcds-summer-2022/blob/main/assignments/A3_Reproducibility/south_german_credit_data_preprocessed.csv).
 2. Optimize your model, until you are satisfied.
 3. At what point did you stop? :pencil2: Reflect on what made you satisfied with the model's performance. Document your insights into a separate markdown cell inside your notebook!
 
