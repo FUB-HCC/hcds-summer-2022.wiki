@@ -1,5 +1,5 @@
 [🏠 ](https://github.com/FUB-HCC/hcds-summer-2022/wiki)&nbsp;
-[:arrow_backward: 05 | Exercise](../wiki/04_exercise_A3)
+[:arrow_backward: 05 | Exercise](../wiki/05_exercise)
 :white_circle:
 [07 | Exercise :arrow_forward:]()
 
