@@ -52,9 +52,7 @@ This task is intended to be open-ended so that you are able to explore and try o
 ### Reproducing Results
 :exclamation: **Note**: Despite the problems with the German Credit dataset, we will still be using it for this exercise. Reproducing the results is still possible, while drawing different conclusions from it. Maybe you are able to find something that should have raised some eyebrows in the original work.
 
-For the next task, you will try to reproduce the results from someone else; a model from the paper called [Fairness definitions explained][3]<sup>[3]</sup>. As you can imagine from the paper's name, we will come back to it later for our exercise on fairness. Use this opportunity to get familiar with it.
-
-Here is how the authors describe their model:
+For the next task, you will try to reproduce the results from someone else; a model from the paper called [Fairness definitions explained][3]<sup>[3]</sup>. Here is how the authors describe their model:
 > For our discussion, we trained an off-the-shelf logistic regression classifier in Python. We applied the ten-fold cross-validation technique, using 90% of the data for training and the remaining 10% of the data for testing and illustrating each of the definitions. We used numerical and binary attributes directly as features in the classification and converted each categorical attribute to a set of binary features, arriving at 48 features in total.
 
 1. Read at least the first two pages of the paper (everything before the `Statistical Metrics` subsection)
