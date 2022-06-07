@@ -1,7 +1,7 @@
 [🏠 ](https://github.com/FUB-HCC/hcds-summer-2022/wiki)&nbsp;
 [:arrow_backward: 05 | Exercise](../wiki/05_exercise)
 :white_circle:
-[07 | Exercise :arrow_forward:]()
+[07 | Exercise :arrow_forward:](../wiki/07_exercise_A4)
 
 # 06 | Exercise - Creating Datasheets
 `31.05.22`
