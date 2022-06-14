@@ -1,7 +1,7 @@
 [🏠 ](https://github.com/FUB-HCC/hcds-summer-2022/wiki)&nbsp;
-[:arrow_backward: 05 | Exercise](../wiki/07_exercise_A4)
+[:arrow_backward: 07 | Exercise](../wiki/07_exercise_A4)
 :white_circle:
-[07 | Exercise :arrow_forward:]()
+[09 | Exercise :arrow_forward:]()
 
 # 08 | Exercise - Fairness Metrics and Bias Mitigation Algorithms
 `14.06.22`
@@ -21,7 +21,7 @@ In this exercise session, we will discuss fairness metrics and bias mitigation a
 ## In-exercise Task: Fairness Metrics
 The task is discussed during the exercise and the instructions can be found in the [session notes][6].
 
-If you'd like to create a presentation, you may upload in under: `hcds-summer-2022/exercise/tasks/ex08/`.
+If you'd like to create a presentation, you may upload it under: `hcds-summer-2022/exercise/tasks/ex08/`.
 
 ### Resources
 These resources should help with the task for your chosen metric.
