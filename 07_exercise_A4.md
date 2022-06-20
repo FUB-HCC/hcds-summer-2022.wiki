@@ -43,12 +43,12 @@ In this task, you will get familiar with AIF360. You will use it to try to detec
 5. Select a protected attribute from your chosen dataset for the next steps.
 6. Compute multiple fairness metrics on that attribute (minimum: 4).
 7. Try to mitigate bias using one of the bias mitigation algorithms provided by the toolkit. 
-   1. If required by the algorithm, **train a classifier on the data**. 
+   - If required by the algorithm, **train a classifier on the data**. 
    - What types of bias mitigation algorithm are available. :pencil2: Write down your answer in a markdown cell.
    - :pencil2: Do you see a difference between the different types of algorithms?
 8. Compute your fairness metrics again after the mitigation step.
 9. Compare your pre- and post mitigation metrics.
-   1.  If you trained a classifier, evaluate it's performance before and after the mitigation.ß
+   - If you trained a classifier, evaluate it's performance before and after the mitigation.
    - :pencil2: What changes are you able to witness? 
 
 **Repeat steps 6 to 9 again for at least four different bias mitigation algorithms**. After that, you can also look into a different protected attribute.
