@@ -53,7 +53,7 @@ In this task, you will get familiar with AIF360. You will use it to try to detec
 
 **Repeat steps 6 to 9 again for at least four different bias mitigation algorithms**. After that, you can also look into a different protected attribute.
 
-pencil2: Write down the differences between the results of your mitigation steps.
+:pencil2: Write down the differences between the results of your mitigation steps.
 
 
 ### Fairness Tools Overview
