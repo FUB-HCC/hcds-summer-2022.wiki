@@ -41,16 +41,19 @@ We will use the tutorial [Basic usage, two class. We explain random forest class
     - What questions is LIME able to answer and why?
     - Would you incorporate tools like LIME into your data science practice and how?
 
+If you experience any trouble running the notebook on your machine, you may try using one of the online jupyter notebook services listed under the [wiki's tools page](../wiki/00_tools).
+
 ### LIME Model Work
 Now that you (hopefully) have an understanding of LIME's basic functionality, it is time to go back to the [South German Credit dataset](https://github.com/FUB-HCC/hcds-summer-2022/blob/main/assignments/A3_Reproducibility/southern%20german%20credit/south_german_credit_data_preprocessed.csv)<sup>[2]</sup> you already know from the previous assignments.
 
-1. Train multiple "less interpretable" classifiers on the South German Credit data.
-2. Make use of LIME to generate local explanations for predictions on the same entries over all your classifiers.
+1. Train a "less interpretable" classifiers on the South German Credit data.
+2. Make use of LIME to generate local explanations for predictions of your classifier.
 3. :pencil2: Write down your insights.
-   - Is there a difference between the classifiers?
    - Were the explanations helpful to you?
    - Do you think that LIME helps you better understand the models' behaviors? 
-   - Are you more confidant in the models than before?
+   - Are you more confident in the models than before?
+
+You may repeat this process for different classifiers and look for differences in the explanations.
 
 [Optional] Try LIME out with different datasets and models you find interesting and check out the different LIME [examples](https://github.com/marcotcr/lime/tree/master/doc/notebooks).
 
