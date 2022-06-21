@@ -1,7 +1,7 @@
 [🏠 ](https://github.com/FUB-HCC/hcds-summer-2022/wiki)&nbsp;
 [:arrow_backward: 07 | Exercise](../wiki/07_exercise_A4)
 :white_circle:
-[09 | Exercise :arrow_forward:]()
+[09 | Exercise :arrow_forward:](../wiki/09_exercise_A5)
 
 # 08 | Exercise - Fairness Metrics and Bias Mitigation Algorithms
 `14.06.22`
