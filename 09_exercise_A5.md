@@ -53,7 +53,7 @@ Now that you (hopefully) have an understanding of LIME's basic functionality, it
    - Do you think that LIME helps you better understand the models' behaviors? 
    - Are you more confident in the models than before?
 
-You may repeat this process for different classifiers and look for differences in the explanations.
+[Optional] You may repeat this process for different classifiers and look for differences in the explanations.
 
 [Optional] Try LIME out with different datasets and models you find interesting and check out the different LIME [examples](https://github.com/marcotcr/lime/tree/master/doc/notebooks).
 
