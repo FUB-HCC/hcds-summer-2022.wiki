@@ -30,9 +30,9 @@ Create your group subfolder in `hcds-summer-2022/assignments/A5_Explanations/` w
 ### LIME Introduction
 We will use the tutorial [Basic usage, two class. We explain random forest classifiers.](https://marcotcr.github.io/lime/tutorials/Lime%20-%20basic%20usage%2C%20two%20class%20case.html) provided in the [LIME repository](https://github.com/marcotcr/lime) on GitHub as an introduction to LIME.
 1. Get familiar with the [LIME GitHub repository](https://github.com/marcotcr/lime) on GitHub and read their README.
-2. Follow the installations instructions in the [README](https://github.com/marcotcr/lime/blob/master/README.md) file.
+2. Follow the installation instructions in the [README](https://github.com/marcotcr/lime/blob/master/README.md) file.
 3. Get the [tutorial notebook](https://github.com/FUB-HCC/hcds-summer-2022/blob/main/assignments/A5_Explanations/LIME_tutorial_notebook.ipynb) running on your machines.
-4. Step through the notebook and understand what is happening in each line. :pencil2: Please add markdown cells to your notebook to document your understanding of what is happening. You can also write down the question you have in mind, while stepping through the notebook, or include links or references you used to get a deeper understanding of the notebook.
+4. Step through the notebook and understand what is happening in each line. :pencil2: Please add markdown cells to your notebook to document your understanding of what is happening. You can also write down the question you have in mind while stepping through the notebook, or include links or references you used to get a deeper understanding of the notebook.
 5. Look at explanations for **at least three different documents** of the given [newsgroup dataset](https://scikit-learn.org/0.19/datasets/twenty_newsgroups.html) (currently document number 83 is used).
 6. :pencil2: Add a new markdown cell and please answer the following questions: 
     - What did you learn about the model?
@@ -41,17 +41,18 @@ We will use the tutorial [Basic usage, two class. We explain random forest class
     - What questions is LIME able to answer and why?
     - Would you incorporate tools like LIME into your data science practice and how?
 
-If you experience any trouble running the notebook on your machine, you may try using one of the online jupyter notebook services listed under the [wiki's tools page](../wiki/00_tools).
+:exclamation: If you experience any trouble running the notebook on your machine, you may try using one of the online jupyter notebook services listed under the [wiki's tools page](../wiki/00_tools).
 
 ### LIME Model Work
 Now that you (hopefully) have an understanding of LIME's basic functionality, it is time to go back to the [South German Credit dataset](https://github.com/FUB-HCC/hcds-summer-2022/blob/main/assignments/A3_Reproducibility/southern%20german%20credit/south_german_credit_data_preprocessed.csv)<sup>[2]</sup> you already know from the previous assignments.
 
-1. Train a "less interpretable" classifiers on the South German Credit data.
-2. Make use of LIME to generate local explanations for predictions of your classifier.
+1. Train a _"less interpretable"_ classifiers on the South German Credit data, or use your previous one.
+2. Make use of LIME to generate local explanations for the predictions of your classifier.
 3. :pencil2: Write down your insights.
    - Were the explanations helpful to you?
-   - Do you think that LIME helps you better understand the models' behaviors? 
-   - Are you more confident in the models than before?
+   - Do you think that LIME helps you better understand the model's behaviors? 
+   - Are you more confident in the model than before?
+4. :pencil2: What is the _gist_ of the model's prediction behavior? What is your understanding of it and how would you explain it to a non-expert? 
 
 [Optional] You may repeat this process for different classifiers and look for differences in the explanations.
 
