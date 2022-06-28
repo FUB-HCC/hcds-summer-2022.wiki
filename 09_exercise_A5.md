@@ -51,7 +51,7 @@ Now that you (hopefully) have an understanding of LIME's basic functionality, it
 3. :pencil2: Write down your insights.
    - Were the explanations helpful to you?
    - Do you think that LIME helps you better understand the model's behaviors? 
-   - Are you more confident in the model than before?
+   - Are you more confident in your knowledge about the model than before?
 4. :pencil2: What is the _gist_ of the model's prediction behavior? What is your understanding of it and how would you explain it to a non-expert? 
 
 [Optional] You may repeat this process for different classifiers and look for differences in the explanations.
