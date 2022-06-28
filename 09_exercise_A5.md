@@ -3,7 +3,7 @@
 :white_circle:
 [10 | Exercise :arrow_forward:](../wiki/10_exercise)
 
-# 09 | Exercise - Fairness
+# 09 | Exercise
 `21.06.22`
 
 In this exercise session, we will review and discuss the fourth assignment. After that, we will get familiar with a tool for explainable AI in the fifth assignment.
