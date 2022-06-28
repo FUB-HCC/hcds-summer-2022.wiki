@@ -31,7 +31,7 @@ Create your group subfolder in `hcds-summer-2022/assignments/A5_Explanations/` w
 We will use the tutorial [Basic usage, two class. We explain random forest classifiers.](https://marcotcr.github.io/lime/tutorials/Lime%20-%20basic%20usage%2C%20two%20class%20case.html) provided in the [LIME repository](https://github.com/marcotcr/lime) on GitHub as an introduction to LIME.
 1. Get familiar with the [LIME GitHub repository](https://github.com/marcotcr/lime) on GitHub and read their README.
 2. Follow the installation instructions in the [README](https://github.com/marcotcr/lime/blob/master/README.md) file.
-3. Get the [tutorial notebook](https://github.com/FUB-HCC/hcds-summer-2022/blob/main/assignments/A5_Explanations/LIME_tutorial_notebook.ipynb) running on your machines.
+3. Get the [tutorial notebook](https://github.com/FUB-HCC/hcds-summer-2022/blob/main/assignments/A5_Explanations/LIME_tutorial_notebook.ipynb) running on your machines.:exclamation:Don't commit changes to this notebook!
 4. Step through the notebook and understand what is happening in each line. :pencil2: Please add markdown cells to your notebook to document your understanding of what is happening. You can also write down the question you have in mind while stepping through the notebook, or include links or references you used to get a deeper understanding of the notebook.
 5. Look at explanations for **at least three different documents** of the given [newsgroup dataset](https://scikit-learn.org/0.19/datasets/twenty_newsgroups.html) (currently document number 83 is used).
 6. :pencil2: Add a new markdown cell and please answer the following questions: 
