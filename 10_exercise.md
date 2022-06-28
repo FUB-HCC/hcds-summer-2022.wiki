@@ -47,6 +47,6 @@ If you create a presentation, you may upload it under: `hcds-summer-2022/exercis
 <sup>[1]</sup> S. M. Lundberg and S.-I. Lee, “A Unified Approach to Interpreting Model Predictions,” NIPS 2017
 
 
-[1]: https://papers.nips.cc/paper/2017/file/9a49a25d845a483fae4be7e341368e36-Paper.pdf
+[1]: https://papers.nips.cc/paper/2017/file/8a20a8621978632d76c43dfd28b67767-Paper.pdf
 [2]: https://github.com/FUB-HCC/hcds-summer-2022/blob/main/exercise/HCDS22_Exercise-10.pdf
 [3]: https://github.com/slundberg/shap
