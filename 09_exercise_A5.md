@@ -1,7 +1,7 @@
 [🏠 ](https://github.com/FUB-HCC/hcds-summer-2022/wiki)&nbsp;
 [:arrow_backward: 08 | Exercise](../wiki/08_exercise)
 :white_circle:
-[10 | Exercise :arrow_forward:]()
+[10 | Exercise :arrow_forward:](../wiki/10_exercise)
 
 # 07 | Exercise - Fairness
 `21.06.22`
