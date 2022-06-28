@@ -21,20 +21,20 @@ In this exercise session, we discuss how interpretable current explanation metho
 [Slides for the tenth exercise][2].
 
 ## SHAP Demonstration
-We'll be looking at one of the most popular explanation tool in a demo session. The tool was first proposed by Lundberg and Lee in the paper *"A Unified Approach to Interpreting Model Predictions"*, which you can find [here][1]<sup>[1]</sup>.
+We'll be looking at one of the most popular explanation tools in a demo session. The tool was first proposed by Lundberg and Lee in the paper *"A Unified Approach to Interpreting Model Predictions"*, which you can find [here][1]<sup>[1]</sup>.
 
 ## In-exercise Task: Interpretable Explanations
 <!-- The task is discussed during the exercise and the instructions can be found in the [session notes][2]. -->
 
-Imagine yourself working in a team that develops an *"AI-powered decision support system"*, which goal is to help its users make an informed decision in the credit loan approval process. Based on several attributes of a loan applicant, your system is predicting their credit rating. At the end, you want to showcase this rating to the system's users and explain how this rating was derived. However, this explanations are still not implemented. Although your system is very sophisticated, you have an expert's understanding of its functionality. You know of current explanation methods, but you find them to complex for non-experts. Together with your team, you now have to find an appropriate way to explain your system's decisions to a lay-person.
+Imagine yourself working in a team that develops an *"AI-powered decision support system"*, which goal is to help its users make an informed decision in the credit loan approval process. Based on several attributes of a loan applicant, your system is predicting their credit rating. In the end, you want to showcase this rating to the system's users and explain how this rating was derived. However, these explanations are still not implemented. Although your system is very sophisticated, you have an expert's understanding of its functionality. You know of current explanation methods, but you find them too complex for non-experts. Together with your team, you now have to find an appropriate way to explain your system's decisions to a lay-person.
 
-**Task:**  Think about possible ways to explain such complex decisions to non-experts. Based on your thoughts, create a design mockup of how such a more interpretable explanation could look like (e.g. on paper).
+**Task:**  Think about possible ways to explain such complex decisions to non-experts. Based on your thoughts, create a design mockup of what such a more interpretable explanation could look like (e.g. on paper).
 
 What you may consider:
 - There are multiple users of the system with very different needs. How could you help fulfill them?
 - The context of the decisions and how they are delivered.
 - What are possible mental models that the users may have?
-- What is making current explanation hard to interpret?
+- What is making current explanations hard to interpret?
 - What kind of abstractions are necessary?
 
 Because of the limited time in the exercise, **focus on one aspect** that you would like to address.
