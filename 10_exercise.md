@@ -1,7 +1,7 @@
 [🏠 ](https://github.com/FUB-HCC/hcds-summer-2022/wiki)&nbsp;
 [:arrow_backward: 09 | Exercise](../wiki/09_exercise_A5)
 :white_circle:
-[11 | Exercise :arrow_forward:]()
+[11 | Exercise :arrow_forward:](../wiki/11_exercise_A6)
 
 # 08 | Exercise - Interpretable Explanations
 `28.06.22`
