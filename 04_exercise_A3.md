@@ -37,7 +37,7 @@ Now you will have the opportunity to use the knowledge of the dataset you gained
 
 In this task, you shall also demonstrate that you can follow best practices for open scientific research in designing and implementing your project and make your project fully reproducible by others. Review the [reproducibility slides from the lecture](https://github.com/FUB-HCC/hcds-summer-2022/blob/main/lecture/HCDS22-03_Reproducibility.pdf). While working on the task, **keep in mind the key practices of a reproducible workflow**.
 
-1. Build a model that is predicting the creditworthiness of applicants. Make us of the pre-processed [South German Credit dataset](https://github.com/FUB-HCC/hcds-summer-2022/blob/main/assignments/A3_Reproducibility/south_german_credit_data_preprocessed.csv).
+1. Build a model that is predicting the creditworthiness of applicants. Make use of the pre-processed [South German Credit dataset](https://github.com/FUB-HCC/hcds-summer-2022/blob/main/assignments/A3_Reproducibility/south_german_credit_data_preprocessed.csv).
 2. Optimize your model, until you are satisfied.
 3. At what point did you stop? :pencil2: Reflect on what made you satisfied with the model's performance. Document your insights into a separate markdown cell inside your notebook!
 
