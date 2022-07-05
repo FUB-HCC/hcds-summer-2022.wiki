@@ -50,7 +50,7 @@ Normally, we would have elicited the explanation needs of users through multiple
 - Can I trust the score?
 - How confident is the decision support system in its prediction?
 
-Most loan officer have a bachelor's degree the field of business or finance. They have knowledge in accounting, reading financial reports and analytics.
+Most loan officers have a bachelor's degree in the field of business or finance. They have knowledge in accounting, reading financial reports, and analytics.
 
 ### Explanation abstractions
 With these questions established, you can now think about the explanations your system should provide.
@@ -66,11 +66,11 @@ Keep the description of these actions short (not more than 15 words)!
 
 ### Explanation representations and interaction design
 <!-- In the best case, you would involve domain experts and target users in something like a **participatory design** workshop to generate a prototype for your explanation interface. But you don't have access to that for this assignment. -->
-Now we finally want to create the explanations that the target users will be able to interact with in the end. For that we have to decide how the explanations should look like and how you can move between them. The result will be a low-fidelity prototype of your explanation interface.
+Now we finally want to create the explanations that the target users will be able to interact with in the end. For that, we have to decide how the explanations should look and how you can move between them. The result will be a low-fidelity prototype of your explanation interface.
 
 **Tasks 6.2**: 
 - Create a simple mockup for a base interface view for your *"AI-powered decision support system"*. This is the view that is displaying the predicted credit rating to the user.
-- Think about appropriate ways to represent your explanations to the target user. They should be based on your identified tasks from above and answer the target user's explanation needs. Create mockups of how they would look like! 
+- Think about appropriate ways to represent your explanations to the target user. They should be based on your identified tasks from above and answer the target user's explanation needs. Create mockups of how they would look! 
 
 These mockups should be **low-fidelity** (they may simply be drawn on a piece of paper and then scanned and included in your pdf). You also **don't have to** create mockups of your explanations for all user questions! Do **at least two** explanation mockups so that you can have an interaction between them later.
 
@@ -78,7 +78,7 @@ These mockups should be **low-fidelity** (they may simply be drawn on a piece of
 
 Make sure to name your components and describe your interactions so that another person is able to understand what is shown!
 
-:exclamation: Here is a reminder to review the resources below for examples, guidance, and for prototyping tools. 
+:exclamation: Here is a reminder to review the resources below for examples, guidance, and prototyping tools. 
 
 <!-- Look at the principles of good design page from the [lecture 09 slides](https://github.com/FUB-HCC/hcds-summer-2022/blob/main/lecture/HCDS22-09_Interpretability.pdf). -->
 
@@ -97,7 +97,7 @@ We only looked at one type of potential target user. Think about the explanation
 It is recommended that you review the slides from the lecture and the previous exercise. There are also some other pages providing tips regarding the design.
 - [Slides from the last exercise](https://github.com/FUB-HCC/hcds-summer-2022/blob/main/exercise/HCDS22_Exercise-11.pdf) Starting from page 6. Provides an example to designing explanation systems by Anuyah et. al.<sup>[1]</sup> that this assignment is based upon.
 - All lecture slides covering explanations: [lecture 8](https://github.com/FUB-HCC/hcds-summer-2022/blob/main/lecture/HCDS22-08_Explainability.pdf), [lecture 9](https://github.com/FUB-HCC/hcds-summer-2022/blob/main/lecture/HCDS22-09_Interpretability.pdf), [lecture 10]()
-- [Explainable AI Guidelines](https://experience.sap.com/fiori-design-web/explainable-ai/) (only the non SAP software specific parts)
+- [Explainable AI Guidelines](https://experience.sap.com/fiori-design-web/explainable-ai/) (only the non-SAP software specific parts)
 - [Guidelines for Human-AI Interaction Design](https://www.microsoft.com/en-us/research/blog/guidelines-for-human-ai-interaction-design/)
 
 **Tools**
