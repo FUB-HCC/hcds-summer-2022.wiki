@@ -6,7 +6,7 @@
 # 11 | Exercise
 `05.07.22`
 
-In this exercise session, we will review and discuss the fourth assignment. After that, we will get familiar with a tool for explainable AI in the fifth assignment.
+In this exercise session, we will review and discuss the fifth assignment. After that, we will get familiar with designing an explanation interface.
 
 ## Agenda
 - 10:15 - 10:20: Welcome and arrival
@@ -47,7 +47,10 @@ Normally, we would have elicited the explanation needs of users through multiple
 - How did the score come to be?
 - What is the relevant information for this applicant? (payment history, background, reasons for the loan, etc.)
 - Is the score impacted by sensitive attributes like sex or race?
+- Can I trust the score?
 - How confident is the decision support system in its prediction?
+
+Most loan officer have a bachelor's degree the field of business or finance. They have knowledge in accounting, reading financial reports and analytics.
 
 ### Explanation abstractions
 With these questions established, you can now think about the explanations your system should provide.
@@ -63,17 +66,17 @@ Keep the description of these actions short (not more than 15 words)!
 
 ### Explanation representations and interaction design
 <!-- In the best case, you would involve domain experts and target users in something like a **participatory design** workshop to generate a prototype for your explanation interface. But you don't have access to that for this assignment. -->
-Now we finally want to create the explanations that the target users will be able to interact with in the end. The result will be a low-fidelity prototype of your explanation interface.
+Now we finally want to create the explanations that the target users will be able to interact with in the end. For that we have to decide how the explanations should look like and how you can move between them. The result will be a low-fidelity prototype of your explanation interface.
 
 **Tasks 6.2**: 
-- Create a simple mockup for a base interface view for your *"AI-powered decision support system"* that is displaying the predicted credit rating to the users.
-- Think about appropriate ways to represent explanations to the user questions, based on your identified tasks. Create mockups of how they would look like! 
+- Create a simple mockup for a base interface view for your *"AI-powered decision support system"*. This is the view that is displaying the predicted credit rating to the user.
+- Think about appropriate ways to represent your explanations to the target user. They should be based on your identified tasks from above and answer the target user's explanation needs. Create mockups of how they would look like! 
 
-These mockups should be **low-fidelity** (they may simply be drawn on a piece of paper and then scanned and included in your pdf). You also **don't have to** create mockups of your explanations for all user questions! Cover **at least two** mockups of your explanation representation so that you can have an interaction between them later.
+These mockups should be **low-fidelity** (they may simply be drawn on a piece of paper and then scanned and included in your pdf). You also **don't have to** create mockups of your explanations for all user questions! Do **at least two** explanation mockups so that you can have an interaction between them later.
 
 - Design the interaction between your base view and your explanation representations in a meaningful way and keep the user experience in mind. Visualize the interactions through connections between the different components!
 
-Make sure to name your components and describe your interactions so that another person is able to understand what is shown.
+Make sure to name your components and describe your interactions so that another person is able to understand what is shown!
 
 :exclamation: Here is a reminder to review the resources below for examples, guidance, and for prototyping tools. 
 
@@ -85,14 +88,14 @@ Normally, you would evaluate your low-fidelity prototypes with your intended aud
 Instead, we will be looking together at your prototypes in the exercise session on `June 19th, 2022` and provide feedback on them.
 
 ### Comparison with other users
-We only looked at one type of potential target user. Think about the explanation needs of yourselves, as the **developer** of the system. How would your explanation needs differ from the target user? What changes would you implement in your low-fidelity prototype?
+We only looked at one type of potential target user. Think about the explanation needs of yourselves, as the **developer** of the system. How would your explanation needs differ from the ones of the target user? What changes would you implement in your low-fidelity prototype?
 
 **Tasks 6.3**: 
-- :pencil2: Document your answers to these questions. You may also present of visualization of your changes.
+- :pencil2: Document your answers to these questions. You may also visualize your changes in the low-fidelity prototype.
 
 ### Resources
 It is recommended that you review the slides from the lecture and the previous exercise. There are also some other pages providing tips regarding the design.
-- [Slides from the last exercise](https://github.com/FUB-HCC/hcds-summer-2022/blob/main/exercise/HCDS22_Exercise-11.pdf) Starting from page 6. Provides an example to designing explanation systems by Anuyah et. al.<sup>[1]</sup>
+- [Slides from the last exercise](https://github.com/FUB-HCC/hcds-summer-2022/blob/main/exercise/HCDS22_Exercise-11.pdf) Starting from page 6. Provides an example to designing explanation systems by Anuyah et. al.<sup>[1]</sup> that this assignment is based upon.
 - All lecture slides covering explanations: [lecture 8](https://github.com/FUB-HCC/hcds-summer-2022/blob/main/lecture/HCDS22-08_Explainability.pdf), [lecture 9](https://github.com/FUB-HCC/hcds-summer-2022/blob/main/lecture/HCDS22-09_Interpretability.pdf), [lecture 10]()
 - [Explainable AI Guidelines](https://experience.sap.com/fiori-design-web/explainable-ai/) (only the non SAP software specific parts)
 - [Guidelines for Human-AI Interaction Design](https://www.microsoft.com/en-us/research/blog/guidelines-for-human-ai-interaction-design/)
@@ -116,7 +119,7 @@ Assigned groups will review each other's submissions from the assignments.
 
 The **deadline** for both peer-reviews is **July 26th, 2022 at 10 AM**.
 
-You can find the submission of your peers here: `/hcds-summer-2022/assignments/A5_Explanations/`, and here: `/hcds-summer-2022/assignments/A6_TITLE/`
+You can find the submission of your peers here: `/hcds-summer-2022/assignments/A5_Explanations/`, and here: `/hcds-summer-2022/assignments/A6_Exp_Int/`
 
 The assigned groups for the peer-review of **A5** are:
 ```
