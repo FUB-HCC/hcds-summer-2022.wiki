@@ -39,13 +39,13 @@ You are working in a team that develops an *"AI-powered decision support system"
 
 In order to be able to work on the tasks, you have to put yourself in the position of the developers of this hypothetical decision support system. You are allowed to take creative liberties with the scenario and the system if you so wish to. 
 
-Normally, we would have elicited explanation needs of users through multiple rigorous data collection methods **with** and **without** active user involvement. For this assignment, we assume that this has already been done. The results were the following user questions for one specific target user.
+Normally, we would have elicited the explanation needs of users through multiple rigorous data collection methods **with** and **without** active user involvement. For this assignment, we assume that this has already been done. The results were the following user questions for one specific target user.
 
 **User Questions** for a loan officer, working in the credit department of a bank and responsible for managing credit risk and loan approval:
 - What is the meaning of the score?
-- When is a score considered to be good or a bad?
-- How did the score came to be?
-- What are the relevant information for this applicant? (payment history, background, reasons for the loan etc.)
+- When is a score considered to be good or bad?
+- How did the score come to be?
+- What is the relevant information for this applicant? (payment history, background, reasons for the loan, etc.)
 - Is the score impacted by sensitive attributes like sex or race?
 - How confident is the decision support system in its prediction?
 
@@ -55,14 +55,14 @@ With these questions established, you can now think about the explanations your 
 **Task 6.1**: 
 - Map the user questions to abstract system tasks/actions that can be done to help answer these questions.
 
-For example, if the user question wants to know the best time to visit a crowded place the abstract task could be to determine the usual distribution of visitor throughout the day.
+For example, if the user question wants to know the best time to visit a crowded place the abstract task could be to determine the usual distribution of visitors throughout the day.
 
 - :pencil2: Write down tasks/actions and include them in your `A6_Exp_Int.pdf` file. 
 
 Keep the description of these actions short (not more than 15 words)! 
 
 ### Explanation representations and interaction design
-<!-- In the best case you would involve domain experts and targets users in something like a **participatory design** workshop to generate a prototype for your explanation interface. But you don't have access to that for this assignment. -->
+<!-- In the best case, you would involve domain experts and target users in something like a **participatory design** workshop to generate a prototype for your explanation interface. But you don't have access to that for this assignment. -->
 Now we finally want to create the explanations that the target users will be able to interact with in the end. The result will be a low-fidelity prototype of your explanation interface.
 
 **Tasks 6.2**: 
@@ -75,7 +75,7 @@ These mockups should be **low-fidelity** (they may simply be drawn on a piece of
 
 Make sure to name your components and describe your interactions so that another person is able to understand what is shown.
 
-:exclamation: Here is a reminder to review the resources to below for examples, guidance and for prototyping tools. 
+:exclamation: Here is a reminder to review the resources below for examples, guidance, and for prototyping tools. 
 
 <!-- Look at the principles of good design page from the [lecture 09 slides](https://github.com/FUB-HCC/hcds-summer-2022/blob/main/lecture/HCDS22-09_Interpretability.pdf). -->
 
@@ -85,7 +85,7 @@ Normally, you would evaluate your low-fidelity prototypes with your intended aud
 Instead, we will be looking together at your prototypes in the exercise session on `June 19th, 2022` and provide feedback on them.
 
 ### Comparison with other users
-We only looked at on type of potential target user. Think about the explanation needs of yourselves, as the **developer** of the system. How would your explanation needs differ from the target user? What changes would you implement in your low-fidelity prototype?
+We only looked at one type of potential target user. Think about the explanation needs of yourselves, as the **developer** of the system. How would your explanation needs differ from the target user? What changes would you implement in your low-fidelity prototype?
 
 **Tasks 6.3**: 
 - :pencil2: Document your answers to these questions. You may also present of visualization of your changes.
@@ -99,7 +99,7 @@ It is recommended that you review the slides from the lecture and the previous e
 
 **Tools**
 
-Here are some tools that you can use in the creation your low-fidelity prototype. As already mentioned, they are **not required** and something drawn on paper is just as valid.
+Here are some tools that you can use in the creation of your low-fidelity prototype. As already mentioned, they are **not required** and something drawn on paper is just as valid.
 - [Figma](https://www.figma.com/)
 - [Balsamiq](https://balsamiq.com/)
 - [Penpot](https://penpot.app/)
@@ -114,7 +114,7 @@ Assigned groups will review each other's submissions from the assignments.
 
 :exclamation: Because this is the last assignment, you will have to do two peer-reviews, one for assignment 5 and one for assignment 6, after its deadline on July 19th, 2022. 
 
-The **deadline** for both peer-reviews is **July 26th, 2022 at 10AM**.
+The **deadline** for both peer-reviews is **July 26th, 2022 at 10 AM**.
 
 You can find the submission of your peers here: `/hcds-summer-2022/assignments/A5_Explanations/`, and here: `/hcds-summer-2022/assignments/A6_TITLE/`
 
