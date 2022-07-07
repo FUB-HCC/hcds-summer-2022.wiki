@@ -96,7 +96,7 @@ We only looked at one type of potential target user. Think about the explanation
 ### Resources
 It is recommended that you review the slides from the lecture and the previous exercise. There are also some other pages providing tips regarding the design.
 - [Slides from the last exercise](https://github.com/FUB-HCC/hcds-summer-2022/blob/main/exercise/HCDS22_Exercise-11.pdf) Starting from page 6. Provides an example to designing explanation systems by Anuyah et. al.<sup>[1]</sup> that this assignment is based upon.
-- All lecture slides covering explanations: [lecture 8](https://github.com/FUB-HCC/hcds-summer-2022/blob/main/lecture/HCDS22-08_Explainability.pdf), [lecture 9](https://github.com/FUB-HCC/hcds-summer-2022/blob/main/lecture/HCDS22-09_Interpretability.pdf), [lecture 10]()
+- All lecture slides covering explanations: [lecture 8](https://github.com/FUB-HCC/hcds-summer-2022/blob/main/lecture/HCDS22-08_Explainability.pdf), [lecture 9](https://github.com/FUB-HCC/hcds-summer-2022/blob/main/lecture/HCDS22-09_Interpretability.pdf), [lecture 10](https://github.com/FUB-HCC/hcds-summer-2022/blob/main/lecture/HCDS22-10_Evaluting.pdf)
 - [Explainable AI Guidelines](https://experience.sap.com/fiori-design-web/explainable-ai/) (only the non-SAP software specific parts)
 - [Guidelines for Human-AI Interaction Design](https://www.microsoft.com/en-us/research/blog/guidelines-for-human-ai-interaction-design/)
 
