@@ -1,7 +1,7 @@
 [🏠 ](https://github.com/FUB-HCC/hcds-summer-2022/wiki)&nbsp;
 [:arrow_backward: 10 | Exercise](../wiki/10_exercise)
 :white_circle:
-[12 | Exercise :arrow_forward:]()
+[12 | Exercise :arrow_forward:](../wiki/12_exercise)
 
 # 11 | Exercise
 `05.07.22`
