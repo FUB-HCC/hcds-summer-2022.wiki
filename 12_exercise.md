@@ -6,7 +6,7 @@
 # 12 | Exercise - Designing an Explanation System ctd.
 `12.07.22`
 
-This exercise session discusses more useful concepts to the design of explanation interfaces. The content is relevant for the work on Assignment 6.
+This exercise session discusses more valuable concepts for the design of explanation interfaces. The content is relevant for the work on Assignment 6.
 
 ## Agenda
 - 10:15 - 10:20: Welcome and arrival
