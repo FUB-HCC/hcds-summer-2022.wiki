@@ -6,7 +6,7 @@
 # 13 | Exercise - Explanation System Evaluation & Course Recap
 `19.07.22`
 
-In this exercise session, we will review and discuss the sixth assignment. Afterwards, we will create a concept map to recap the course together.
+In this exercise session, we will review and discuss the sixth assignment. Afterward, we will create a concept map to recap the course together.
 
 ## Agenda
 - 10:15 - 10:20: Welcome and arrival
