@@ -1,7 +1,7 @@
 [🏠 ](https://github.com/FUB-HCC/hcds-summer-2022/wiki)&nbsp;
 [:arrow_backward: 11 | Exercise](../wiki/11_exercise_A6)
 :white_circle:
-[13 | Exercise :arrow_forward:]()
+[13 | Exercise :arrow_forward:](../wiki/13_exercise)
 
 # 12 | Exercise - Designing an Explanation System ctd.
 `12.07.22`
